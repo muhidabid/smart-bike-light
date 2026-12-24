@@ -1,0 +1,28 @@
+[
+  {
+    "video": "seq_short.avi",
+    "pipeline": "always_dim",
+    "frames_out": 20,
+    "elapsed_s": 0.125843500001356,
+    "effective_fps": 158.927556844688,
+    "src_fps": 10.0,
+    "infer_fps": 5.0,
+    "resize_infer": 0,
+    "quality_n": 20,
+    "quality_luma_mean": 0.7698279622395833,
+    "quality_blurvar_mean": 447.0804970703125
+  },
+  {
+    "video": "seq_short.avi",
+    "pipeline": "never_dim",
+    "frames_out": 20,
+    "elapsed_s": 0.1113135000001639,
+    "effective_fps": 179.67272612909082,
+    "src_fps": 10.0,
+    "infer_fps": 5.0,
+    "resize_infer": 0,
+    "quality_n": 20,
+    "quality_luma_mean": 0.7698279622395833,
+    "quality_blurvar_mean": 447.0804970703125
+  }
+]

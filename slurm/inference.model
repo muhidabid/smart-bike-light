@@ -1,0 +1,40 @@
+#!/bin/bash -l
+#SBATCH --job-name=litsbl_inference  # Job name
+#SBATCH --output=/home/vault/v123be/v123be23/logs/litsbl_infer/test_inf_%A.out     # File where outputs/errors will be saved
+#SBATCH --time=12:00:00             # Time limit (hh:mm:ss)
+#SBATCH --ntasks=1                  # Number of tasks
+#SBATCH --gres=gpu:a100:1            # Request 1 GPU
+#SBATCH --nodes=1                   # Request 1 node
+
+export HPCVAULT=/home/vault/v123be/v123be23
+
+export HF_HOME="$HPCVAULT/.cache/huggingface"
+export HF_HUB_CACHE="$HF_HOME/hub"
+export TRANSFORMERS_CACHE="$HF_HOME/transformers"
+export DIFFUSERS_CACHE="$HF_HOME/diffusers"
+
+# Torch
+export TORCH_HOME="$HPCVAULT/.cache/torch"
+
+# XDG (used by HF + others)
+export XDG_CACHE_HOME="$HPCVAULT/.cache"
+export XDG_CONFIG_HOME="$HPCVAULT/.config"
+
+# Optional but recommended
+export HF_HUB_ENABLE_HF_TRANSFER=1
+
+# Setup environment
+module purge
+module load python
+source /home/hpc/v123be/v123be23/perception-for-smart-bike-lights/.venv/bin/activate
+
+# Proxy if needed
+export http_proxy=http://proxy:80
+export https_proxy=http://proxy:80
+
+# Node-local fast scratch storage (optional)
+export TMPDIR=/tmp/$USER_$SLURM_JOB_ID
+mkdir -p $TMPDIR
+
+# Run training
+python /home/hpc/v123be/v123be23/perception-for-smart-bike-lights/model_test_v3-1.py

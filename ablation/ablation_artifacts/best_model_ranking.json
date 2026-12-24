@@ -1,0 +1,10 @@
+[
+  "lighting_cnn_classifier+light_relevance_cnn",
+  "lighting_classifier_smooth+light_relevance_cnn",
+  "lighting_v3_2",
+  "lighting_v3",
+  "lighting_v3_1",
+  "lighting_cnn_multi",
+  "lighting_classifier_smooth+car_front_back",
+  "lighting_cnn_classifier+car_front_back"
+]

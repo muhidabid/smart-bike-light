@@ -1,0 +1,4266 @@
+{
+  "stats_rows": [
+    {
+      "model": "lighting_v3",
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "start_s": 0.0,
+      "end_s": 22.95,
+      "accuracy": 0.1826086956521739,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.8073394495412844,
+      "tp_low": 0,
+      "fp_low": 88,
+      "fn_low": 6,
+      "tn_low": 21,
+      "latency_mean_s": 19.6,
+      "latency_median_s": 19.6,
+      "latency_n": 1,
+      "infer_ms_mean": 15.643039996654768,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 26.622814339900366,
+      "contrast": 34.88849835165361,
+      "blur": 76.03825835579123,
+      "noise": 2.9421706614287,
+      "n_frames": 115
+    },
+    {
+      "model": "lighting_v3_1",
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "start_s": 0.0,
+      "end_s": 22.95,
+      "accuracy": 0.16521739130434782,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.8256880733944955,
+      "tp_low": 0,
+      "fp_low": 90,
+      "fn_low": 6,
+      "tn_low": 19,
+      "latency_mean_s": 20.0,
+      "latency_median_s": 20.0,
+      "latency_n": 1,
+      "infer_ms_mean": 15.840604344544852,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 26.622814339900366,
+      "contrast": 34.88849835165361,
+      "blur": 76.03825835579123,
+      "noise": 2.9421706614287,
+      "n_frames": 115
+    },
+    {
+      "model": "lighting_v3_2",
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "start_s": 0.0,
+      "end_s": 22.95,
+      "accuracy": 0.19130434782608696,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.7981651376146789,
+      "tp_low": 0,
+      "fp_low": 87,
+      "fn_low": 6,
+      "tn_low": 22,
+      "latency_mean_s": 19.4,
+      "latency_median_s": 19.4,
+      "latency_n": 1,
+      "infer_ms_mean": 16.113787823680628,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 26.622814339900366,
+      "contrast": 34.88849835165361,
+      "blur": 76.03825835579123,
+      "noise": 2.9421706614287,
+      "n_frames": 115
+    },
+    {
+      "model": "lighting_cnn_multi",
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "start_s": 0.0,
+      "end_s": 22.95,
+      "accuracy": 0.7043478260869566,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.25688073394495414,
+      "tp_low": 0,
+      "fp_low": 28,
+      "fn_low": 6,
+      "tn_low": 81,
+      "latency_mean_s": 0.0,
+      "latency_median_s": 0.0,
+      "latency_n": 1,
+      "infer_ms_mean": 9.145673034502112,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 26.622814339900366,
+      "contrast": 34.88849835165361,
+      "blur": 76.03825835579123,
+      "noise": 2.9421706614287,
+      "n_frames": 115
+    }
+  ],
+  "frame_rows": [
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 0.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 1.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 2.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 3.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 4.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 5.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 6.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 7.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 8.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 9.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 10.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 11.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 12.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 13.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 14.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 15.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 16.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 17.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 18.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 19.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 20.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 21.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "gt_03.avi",
+      "variant": "high",
+      "chunk": "full",
+      "t_s": 22.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    }
+  ]
+}

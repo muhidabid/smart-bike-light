@@ -1,0 +1,2766 @@
+{
+  "stats_rows": [
+    {
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "start_s": 870.0,
+      "end_s": 900.0,
+      "accuracy": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 1.0,
+      "tp_low": 0,
+      "fp_low": 150,
+      "fn_low": 0,
+      "tn_low": 0,
+      "latency_mean_s": 0.0,
+      "latency_median_s": 0.0,
+      "latency_n": 0,
+      "infer_ms_mean": 23.08339466969172,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 10,
+      "hold_s": 0.5,
+      "flicker_min_s": 2.0,
+      "brightness": 10.47286400462963,
+      "contrast": 23.49671188120399,
+      "blur": 142.18875491762512,
+      "noise": 3.5369476000467936,
+      "n_frames": 150
+    },
+    {
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "start_s": 870.0,
+      "end_s": 900.0,
+      "accuracy": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 1.0,
+      "tp_low": 0,
+      "fp_low": 150,
+      "fn_low": 0,
+      "tn_low": 0,
+      "latency_mean_s": 0.0,
+      "latency_median_s": 0.0,
+      "latency_n": 0,
+      "infer_ms_mean": 9.039999329249063,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 10,
+      "hold_s": 0.5,
+      "flicker_min_s": 2.0,
+      "brightness": 10.47286400462963,
+      "contrast": 23.49671188120399,
+      "blur": 142.18875491762512,
+      "noise": 3.5369476000467936,
+      "n_frames": 150
+    }
+  ],
+  "frame_rows": [
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.0,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.2,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.4,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.6,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.8,
+      "model": "lighting_classifier_smooth+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 870.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 871.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 872.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 873.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 874.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 875.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 876.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 877.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 878.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 879.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 880.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 881.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 882.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 883.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 884.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 885.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 886.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 887.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 888.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 889.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 890.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 891.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 892.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 893.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 894.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 895.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 896.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 897.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 898.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.0,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.2,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.4,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.6,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt.mp4",
+      "variant": "low",
+      "chunk": "chunk_29",
+      "t_s": 899.8,
+      "model": "lighting_cnn_classifier+light_relevance_cnn",
+      "pred": "low",
+      "gt": "high"
+    }
+  ]
+}

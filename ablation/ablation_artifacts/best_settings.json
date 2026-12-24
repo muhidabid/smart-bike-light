@@ -1,0 +1,10 @@
+{
+  "lighting_v3": "hold_thr0.30_avg20_hold1.0_flick2.0",
+  "lighting_v3_1": "hold_thr0.30_avg20_hold1.0_flick2.0",
+  "lighting_v3_2": "hold_thr0.30_avg20_hold1.0_flick2.0",
+  "lighting_cnn_multi": "hold_thr0.30_avg20_hold1.0_flick2.0",
+  "lighting_classifier_smooth+light_relevance_cnn": "hold_thr0.30_avg10_hold0.5_flick2.0",
+  "lighting_cnn_classifier+light_relevance_cnn": "hold_thr0.30_avg10_hold0.5_flick2.0",
+  "lighting_classifier_smooth+car_front_back": "hold_thr0.40_avg10_hold0.5_flick3.0",
+  "lighting_cnn_classifier+car_front_back": "hold_thr0.40_avg10_hold0.5_flick3.0"
+}

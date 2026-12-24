@@ -1,0 +1,5526 @@
+{
+  "stats_rows": [
+    {
+      "model": "lighting_v3",
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "start_s": 930.0,
+      "end_s": 960.0,
+      "accuracy": 0.9,
+      "precision": 1.0,
+      "recall": 0.8863636363636364,
+      "fpr": 0.0,
+      "tp_low": 117,
+      "fp_low": 0,
+      "fn_low": 15,
+      "tn_low": 18,
+      "latency_mean_s": 0.4149999999999636,
+      "latency_median_s": 0.4149999999999636,
+      "latency_n": 2,
+      "infer_ms_mean": 24.748875335014116,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 21.16636863425926,
+      "contrast": 35.06972063988693,
+      "blur": 479.30104458262,
+      "noise": 6.4224434693654375,
+      "n_frames": 150
+    },
+    {
+      "model": "lighting_v3_1",
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "start_s": 930.0,
+      "end_s": 960.0,
+      "accuracy": 0.54,
+      "precision": 0.9090909090909091,
+      "recall": 0.5303030303030303,
+      "fpr": 0.3888888888888889,
+      "tp_low": 70,
+      "fp_low": 7,
+      "fn_low": 62,
+      "tn_low": 11,
+      "latency_mean_s": 1.115000000000009,
+      "latency_median_s": 1.115000000000009,
+      "latency_n": 2,
+      "infer_ms_mean": 24.93844532640651,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 21.16636863425926,
+      "contrast": 35.06972063988693,
+      "blur": 479.30104458262,
+      "noise": 6.4224434693654375,
+      "n_frames": 150
+    },
+    {
+      "model": "lighting_v3_2",
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "start_s": 930.0,
+      "end_s": 960.0,
+      "accuracy": 0.9266666666666666,
+      "precision": 0.9416058394160584,
+      "recall": 0.9772727272727273,
+      "fpr": 0.4444444444444444,
+      "tp_low": 129,
+      "fp_low": 8,
+      "fn_low": 3,
+      "tn_low": 10,
+      "latency_mean_s": 1.214999999999975,
+      "latency_median_s": 1.214999999999975,
+      "latency_n": 2,
+      "infer_ms_mean": 24.39847599947825,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 21.16636863425926,
+      "contrast": 35.06972063988693,
+      "blur": 479.30104458262,
+      "noise": 6.4224434693654375,
+      "n_frames": 150
+    },
+    {
+      "model": "lighting_cnn_multi",
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "start_s": 930.0,
+      "end_s": 960.0,
+      "accuracy": 0.48,
+      "precision": 1.0,
+      "recall": 0.4090909090909091,
+      "fpr": 0.0,
+      "tp_low": 54,
+      "fp_low": 0,
+      "fn_low": 78,
+      "tn_low": 18,
+      "latency_mean_s": 0.38900000000001,
+      "latency_median_s": 0.38900000000001,
+      "latency_n": 2,
+      "infer_ms_mean": 11.182048000494639,
+      "temporal_mode": "hold",
+      "hazard_threshold": 0.3,
+      "avg_frames": 20,
+      "hold_s": 1.0,
+      "flicker_min_s": 2.0,
+      "brightness": 21.16636863425926,
+      "contrast": 35.06972063988693,
+      "blur": 479.30104458262,
+      "noise": 6.4224434693654375,
+      "n_frames": 150
+    }
+  ],
+  "frame_rows": [
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.8,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.0,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.2,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.4,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.6,
+      "model": "lighting_v3",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.0,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.2,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.4,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.6,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.8,
+      "model": "lighting_v3",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.0,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.2,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.4,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.6,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.8,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.0,
+      "model": "lighting_v3_1",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.2,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.4,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.6,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.8,
+      "model": "lighting_v3_1",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.0,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.2,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.4,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.6,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.8,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.0,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.2,
+      "model": "lighting_v3_2",
+      "pred": "low",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.4,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.6,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.8,
+      "model": "lighting_v3_2",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 930.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 931.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 932.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 933.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 934.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 935.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 936.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 937.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 938.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 939.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 940.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 941.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 942.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 943.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 944.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 945.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 946.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 947.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 948.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 949.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 950.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 951.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 952.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 953.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 954.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 955.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.4,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.6,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 956.8,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.0,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.2,
+      "model": "lighting_cnn_multi",
+      "pred": "low",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "low"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 957.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 958.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.0,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.2,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.4,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.6,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    },
+    {
+      "video": "bike-yt1.mp4",
+      "variant": "low",
+      "chunk": "chunk_31",
+      "t_s": 959.8,
+      "model": "lighting_cnn_multi",
+      "pred": "high",
+      "gt": "high"
+    }
+  ]
+}

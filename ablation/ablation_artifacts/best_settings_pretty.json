@@ -1,0 +1,10 @@
+{
+  "lighting_v3": "hold, thr=0.30, avg=20, hold=1.0, flicker=2.0s",
+  "lighting_v3_1": "hold, thr=0.30, avg=20, hold=1.0, flicker=2.0s",
+  "lighting_v3_2": "hold, thr=0.30, avg=20, hold=1.0, flicker=2.0s",
+  "lighting_cnn_multi": "hold, thr=0.30, avg=20, hold=1.0, flicker=2.0s",
+  "lighting_classifier_smooth+light_relevance_cnn": "hold, thr=0.30, avg=10, hold=0.5, flicker=2.0s",
+  "lighting_cnn_classifier+light_relevance_cnn": "hold, thr=0.30, avg=10, hold=0.5, flicker=2.0s",
+  "lighting_classifier_smooth+car_front_back": "hold, thr=0.40, avg=10, hold=0.5, flicker=3.0s",
+  "lighting_cnn_classifier+car_front_back": "hold, thr=0.40, avg=10, hold=0.5, flicker=3.0s"
+}

@@ -1,0 +1,14 @@
+yolov8-env/
+.venv/
+venv
+dnim.zip/
+yolo-face/
+day/
+night/
+.DS_Store
+__pycache__/
+data.zip
+button_data/*.jpg
+.lgd-nfy0
+.python-version
+abelation/videos

@@ -1,0 +1,2 @@
+timestamp,model_arch,width,best_val_loss_plainCE,test_loss_plainCE,test_acc,sampler_mode,high_class_sampler_multiplier,label_smoothing_train,ema_decay,train_size,val_size,test_size,hazard_min_area_frac,hazard_center_x_low,hazard_center_x_high,hazard_categories,class_distribution_beam
+2026-01-21T14:32:16.822777+00:00,LightingCNNSingle_GN_EMA,48,0.2006569642525341,0.20735943841316293,93.41521480359269,beam,1.5,0.05,0.995,64828,9187,18482,0.004,0.2,0.8,"[""car"", ""person"", ""rider"", ""truck""]","{""0"": 36800, ""1"": 22289, ""2"": 5739}"

@@ -1,0 +1,20 @@
+# Minimal requirements for lit_bench.py
+#
+# Notes:
+# - Tkinter ships with most Python distributions (on Linux it may require `python3-tk`).
+# - Ultralytics is optional; only needed if you want YOLO pipelines.
+# - If you run on Raspberry Pi, consider installing torch from the official wheels for ARM.
+
+numpy
+pandas
+matplotlib
+opencv-python
+pillow
+psutil
+
+# Deep learning
+torch
+
+
+# Optional: YOLO wrappers
+ultralytics

@@ -1,0 +1,4 @@
+video_time_s,button_value,video_file,video_length_s
+0.000,high,gt_01.avi,
+13.100,low,gt_01.avi,
+26.050,high,gt_01.avi,30.050

@@ -1,0 +1,3 @@
+video,pipeline,src_fps,infer_fps,resize_infer,frames_out,elapsed_s,effective_fps,quality_luma_mean,quality_blurvar_mean,quality_n
+seq_short.avi,always_dim,10.0,5.0,0,20,0.125843500001356,158.927556844688,0.7698279622395833,447.0804970703125,20
+seq_short.avi,never_dim,10.0,5.0,0,20,0.1113135000001639,179.67272612909082,0.7698279622395833,447.0804970703125,20
