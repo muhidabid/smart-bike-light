@@ -8,6 +8,7 @@ The current model is trained on BDD100K images with beam labels derived from tim
 
   <img width="10145" height="14252" alt="Smart Bike Lights Poster" src="https://github.com/user-attachments/assets/618d114b-d091-415b-a133-f19f66845a6a" />
 
+- [Slides, Images, Results](https://docs.google.com/presentation/d/1-4bWkIgyIyGEgHAiOdzEEREoCk0vz1lgCNl6Z30xy8Q/edit?usp=sharing)
 - [Project poster (PDF)](docs/Smart%20Bike%20Lights%20Poster.pdf)
 - [Setup, usage, model details, and results](PROJECT_GUIDE.md)
 - [Ablation suite instructions](ablation/README.md)
